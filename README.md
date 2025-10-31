@@ -2,6 +2,10 @@
 
 A first-person 3D hallway exploration application built with OpenTK (OpenGL for C#). Navigate through a zig-zag corridor with realistic lighting and collision detection.
 
+## Demo
+
+https://github.com/user-attachments/assets/f1adb2cc-7f7d-4c29-970a-fa3726f0a405
+
 ## Description
 
 This project demonstrates 3D graphics programming using OpenGL through OpenTK. Features include textured geometry rendering, Phong lighting with a toggleable flashlight, first-person camera controls, and wall collision detection. The player explores a dark hallway using a spotlight that can be turned on and off.
